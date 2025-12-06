@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Premium Color Palette - Inspired by Stripe, Duolingo, Apple */
+    
+    /* Backgrounds */
+    --background: 0 0% 99.5%;
+    --foreground: 210 15% 10%;
+
+    /* Cards & Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 210 15% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 15% 10%;
+
+    /* Primary: Vibrant Blue (Stripe-inspired) */
+    --primary: 220 90% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Vibrant Purple (Premium feel) */
+    --secondary: 280 85% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    /* Accent: Electric Orange (Duolingo-inspired CTAs) */
+    --accent: 30 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Success: Vibrant Green */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning: Warm Yellow */
+    --warning: 38 92% 50%;
+    --warning-foreground: 210 15% 10%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Neutral tones */
+    --muted: 210 8% 90%;
+    --muted-foreground: 210 8% 40%;
+
+    --border: 210 8% 92%;
+    --input: 210 8% 96%;
+    --ring: 220 90% 56%;
+
+    --radius: 1rem;
+    
+    /* Premium spacing scale */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+
+    /* Premium Gradients - Stripe, Duolingo, Apple inspired */
+    --gradient-hero: linear-gradient(135deg, hsl(220 90% 56%) 0%, hsl(280 85% 55%) 50%, hsl(30 100% 50%) 100%);
+    --gradient-hero-soft: linear-gradient(180deg, hsl(220 90% 56% / 0.1) 0%, hsl(280 85% 55% / 0.05) 100%);
+    
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 100%) 0%, hsl(220 90% 56% / 0.05) 100%);
+    --gradient-card-hover: linear-gradient(135deg, hsl(220 90% 56% / 0.08) 0%, hsl(280 85% 55% / 0.05) 100%);
+    
+    --gradient-accent: linear-gradient(135deg, hsl(30 100% 50%) 0%, hsl(0 100% 50%) 100%);
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%) 0%, hsl(160 70% 45%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(220 90% 56%) 0%, hsl(240 85% 50%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(280 85% 55%) 0%, hsl(300 80% 50%) 100%);
+
+    /* Premium Shadows */
+    --shadow-sm: 0 2px 4px hsl(220 90% 56% / 0.08);
+    --shadow-md: 0 8px 16px hsl(220 90% 56% / 0.12);
+    --shadow-lg: 0 20px 40px hsl(220 90% 56% / 0.15);
+    --shadow-xl: 0 30px 60px hsl(220 90% 56% / 0.18);
+    --shadow-glow: 0 0 30px hsl(220 90% 56% / 0.3);
+    --shadow-glow-purple: 0 0 40px hsl(280 85% 55% / 0.25);
+    --shadow-glow-orange: 0 0 40px hsl(30 100% 50% / 0.25);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark Mode - Premium Design */
+    --background: 210 20% 5%;
+    --foreground: 0 0% 98%;
+
+    --card: 210 20% 10%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 210 20% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Vibrant colors in dark mode */
+    --primary: 220 100% 65%;
+    --primary-foreground: 210 20% 5%;
+
+    --secondary: 280 90% 65%;
+    --secondary-foreground: 210 20% 5%;
+
+    --accent: 30 100% 60%;
+    --accent-foreground: 210 20% 5%;
+
+    --success: 142 76% 50%;
+    --success-foreground: 210 20% 5%;
+
+    --warning: 38 92% 60%;
+    --warning-foreground: 210 20% 5%;
+
+    --destructive: 0 84% 65%;
+    --destructive-foreground: 210 20% 5%;
+
+    --muted: 210 10% 25%;
+    --muted-foreground: 210 8% 70%;
+
+    --border: 210 10% 18%;
+    --input: 210 10% 15%;
+    --ring: 220 100% 65%;
+
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 210 20% 98%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 210 15% 60%;
+
+    --accent: 38 85% 55%;
+    --accent-foreground: 220 25% 8%;
+
+    --success: 152 55% 50%;
+    --success-foreground: 220 25% 8%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 210 20% 98%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 185 65% 45%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(185 65% 35%) 0%, hsl(200 60% 40%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(220 25% 12%) 0%, hsl(220 25% 10%) 100%);
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .card-hover {
+    @apply transition-all duration-300 ease-out;
+  }
+  
+  .card-hover:hover {
+    @apply -translate-y-1;
+    box-shadow: var(--shadow-xl);
+  }
+
+  .btn-glow {
+    @apply relative overflow-hidden;
+  }
+
+  .btn-glow::after {
+    content: '';
+    @apply absolute inset-0 opacity-0 transition-opacity duration-300;
+    background: var(--gradient-accent);
+    filter: blur(20px);
+    z-index: -1;
+  }
+
+  .btn-glow:hover::after {
+    @apply opacity-40;
+  }
+
+  .progress-bar {
+    @apply relative overflow-hidden rounded-full;
+    background: hsl(var(--muted));
+  }
+
+  .progress-bar-fill {
+    @apply h-full rounded-full transition-all duration-500 ease-out;
+    background: var(--gradient-success);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-hero);
+  }
+
+  .glass-card {
+    @apply backdrop-blur-sm;
+    background: hsl(var(--card) / 0.8);
+    border: 1px solid hsl(var(--border) / 0.5);
+  }
+}
+
+@layer utilities {
+  .animate-fade-up {
+    animation: fadeUp 0.5s ease-out forwards;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.3s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out forwards;
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .stagger-1 { animation-delay: 0.1s; }
+  .stagger-2 { animation-delay: 0.2s; }
+  .stagger-3 { animation-delay: 0.3s; }
+  .stagger-4 { animation-delay: 0.4s; }
+  .stagger-5 { animation-delay: 0.5s; }
+}
